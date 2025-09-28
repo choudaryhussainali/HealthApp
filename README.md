@@ -62,9 +62,4 @@ Contributions are welcome! Please fork the repo and submit a pull request.
 
 ## 📄 License
 
-MIT License © 2025 Your Name
-
-```
-
-Do you want me to also generate a **requirements.txt** for this `HealthApp` so it’s fully ready to push on GitHub?
-```
+MIT License © 2025 Hussain Ali
